@@ -21,6 +21,14 @@ sys_getpid(void)
   return myproc()->pid;
 }
 
+// assignment 1
+// return the pid of the parent process
+uint64
+sys_getppid(void)
+{
+	return myproc()->parent->pid;
+}
+
 uint64
 sys_fork(void)
 {

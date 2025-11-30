@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 9b65bfcb3f5547261bd1992cf35869052898705e inticoy <inticoy0406@gmail.com> 1743750156 +0900	clone: from github.com:splab-ELE3021/project01-2019031776.git
+9b65bfcb3f5547261bd1992cf35869052898705e 3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 inticoy <inticoy0406@gmail.com> 1744976480 +0900	commit: feat: step 1 FCFS
+3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 inticoy <inticoy0406@gmail.com> 1745134496 +0900	reset: moving to HEAD
+3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 a4b41269adc2cdcba1a7bbbee9eed5d650a9adac inticoy <inticoy0406@gmail.com> 1745209765 +0900	commit: feat: step 2 mode switch
+a4b41269adc2cdcba1a7bbbee9eed5d650a9adac 5aa58f067b7f98fa572942b1c7d6bd3cf6468f5f inticoy <inticoy0406@gmail.com> 1745211569 +0900	commit: feat: step 2.1 yield syscall
+5aa58f067b7f98fa572942b1c7d6bd3cf6468f5f 3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 inticoy <inticoy0406@gmail.com> 1745747097 +0900	checkout: moving from main to 3cbfcc2
+3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 5aa58f067b7f98fa572942b1c7d6bd3cf6468f5f inticoy <inticoy0406@gmail.com> 1745747175 +0900	checkout: moving from 3cbfcc24ffc251354d7da9f69eb17c2ce30f5085 to main
+5aa58f067b7f98fa572942b1c7d6bd3cf6468f5f 9841a35e192c15bcc9442cb729e35ca50c1e1169 inticoy <inticoy0406@gmail.com> 1746022877 +0900	commit: feat: step 4 with pdf
